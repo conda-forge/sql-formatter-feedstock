@@ -1,5 +1,5 @@
 context:
-  version: "15.10.0"
+  version: "15.10.1"
 
 package:
   name: sql-formatter
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/sql-formatter/-/sql-formatter-${{ version }}.tgz
-  sha256: 905eb4fbd22a65af0935ae00f7fc6d6713e36fdd96ba0f0d27a3774ddddc46e2
+  sha256: 5383940473026666d930731d49a8f764257362ccc7890c1a9443b4c4de54daea
 
 build:
   number: 0
